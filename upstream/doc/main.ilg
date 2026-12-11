@@ -1,0 +1,9 @@
+This is makeindex, version 2.17 [TeX Live 2023] (kpathsea + Thai support).
+Scanning style file ./simpleidx.ist...done (3 attributes redefined, 0 ignored).
+Scanning input file main.idx....done (339 entries accepted, 0 rejected).
+Scanning input file main.idx....done (339 entries accepted, 0 rejected).
+Overall 2 files read (678 entries accepted, 0 rejected).
+Sorting entries........done (7186 comparisons).
+Generating output file main.ind....done (447 lines written, 0 warnings).
+Output written in main.ind.
+Transcript written in main.ilg.

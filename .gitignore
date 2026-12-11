@@ -1,0 +1,6 @@
+build/
+data/
+upstream/data/
+*.o
+*.d
+*.opk

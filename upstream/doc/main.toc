@@ -1,0 +1,344 @@
+\par 
+\contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}%
+\contentsline {chapter}{\numberline {2}Starting a New Game}{2}{chapter.2}%
+\contentsline {section}{Download}{2}{section*.1}%
+\contentsline {section}{System Requirements}{2}{section*.2}%
+\contentsline {subsection}{Limitations}{2}{subsection*.3}%
+\contentsline {section}{The Main Menu}{3}{section*.4}%
+\contentsline {subsection}{Single Player Game}{3}{subsection*.5}%
+\contentsline {subsubsection}{Training}{3}{subsubsection*.6}%
+\contentsline {subsubsection}{New Game}{5}{subsubsection*.7}%
+\contentsline {subsection}{Winning and Losing}{10}{subsection*.8}%
+\contentsline {subsubsection}{Load Game}{10}{subsubsection*.9}%
+\contentsline {subsubsection}{Scenario}{11}{subsubsection*.10}%
+\contentsline {subsection}{Multiplayer Game}{12}{subsection*.11}%
+\contentsline {subsubsection}{Lobby}{12}{subsubsection*.12}%
+\contentsline {subsubsection}{7kfans.com}{12}{subsubsection*.13}%
+\contentsline {subsubsection}{Enter Address}{13}{subsubsection*.14}%
+\contentsline {subsubsection}{Local Area Network}{13}{subsubsection*.15}%
+\contentsline {subsubsection}{Multiplayer Options}{13}{subsubsection*.16}%
+\contentsline {subsection}{Encyclopedia}{15}{subsection*.17}%
+\contentsline {subsection}{Hall of Fame}{15}{subsection*.18}%
+\contentsline {subsection}{New Game}{15}{subsection*.19}%
+\contentsline {section}{In-game Main Menu}{16}{section*.20}%
+\contentsline {subsection}{Options}{16}{subsection*.21}%
+\contentsline {subsubsection}{Help}{18}{subsubsection*.22}%
+\contentsline {subsection}{Save Game}{18}{subsection*.23}%
+\contentsline {subsection}{Retire}{19}{subsection*.24}%
+\contentsline {subsection}{Map I.D.}{19}{subsection*.25}%
+\contentsline {section}{Mouse Commands, Hot Keys, and Cheat Codes}{19}{section*.26}%
+\contentsline {subsection}{Mouse Commands}{19}{subsection*.27}%
+\contentsline {subsection}{Hot Keys}{20}{subsection*.28}%
+\contentsline {subsection}{Cheat Codes}{23}{subsection*.29}%
+\contentsline {chapter}{\numberline {3}The Village}{24}{chapter.3}%
+\contentsline {section}{Village Demographics}{24}{section*.30}%
+\contentsline {subsection}{Population/Nationality}{24}{subsection*.31}%
+\contentsline {subsection}{Peasants}{25}{subsection*.32}%
+\contentsline {subsection}{Loyalty}{25}{subsection*.33}%
+\contentsline {subsection}{Quality of Life}{27}{subsection*.34}%
+\contentsline {section}{Commanding Your Peasants}{27}{section*.35}%
+\contentsline {subsection}{Recruit}{27}{subsection*.36}%
+\contentsline {subsection}{Moving between Villages}{27}{subsection*.37}%
+\contentsline {subsection}{Train}{28}{subsection*.38}%
+\contentsline {subsubsection}{How to Train a Unit}{28}{subsubsection*.39}%
+\contentsline {subsubsection}{How to Train more than one Unit at a time}{28}{subsubsection*.40}%
+\contentsline {subsubsection}{Construction}{29}{subsubsection*.41}%
+\contentsline {subsubsection}{Leadership}{29}{subsubsection*.42}%
+\contentsline {subsubsection}{Mining}{30}{subsubsection*.43}%
+\contentsline {subsubsection}{Manufacturing}{30}{subsubsection*.44}%
+\contentsline {subsubsection}{Research}{30}{subsubsection*.45}%
+\contentsline {subsubsection}{Spying}{30}{subsubsection*.46}%
+\contentsline {subsubsection}{More Details on all Trained Units}{31}{subsubsection*.47}%
+\contentsline {section}{Collect Tax}{32}{section*.48}%
+\contentsline {subsection}{Grant}{32}{subsection*.49}%
+\contentsline {chapter}{\numberline {4}The Information Interface}{34}{chapter.4}%
+\contentsline {section}{Kingdoms}{34}{section*.50}%
+\contentsline {subsection}{Information}{35}{subsection*.51}%
+\contentsline {subsubsection}{Allow Attack}{35}{subsubsection*.52}%
+\contentsline {subsection}{Diplomacy and Diplomatic Log}{36}{subsection*.53}%
+\contentsline {section}{Villages}{36}{section*.54}%
+\contentsline {section}{Economy}{36}{section*.55}%
+\contentsline {subsection}{Income}{37}{subsection*.56}%
+\contentsline {subsubsection}{Sale of Goods}{37}{subsubsection*.57}%
+\contentsline {subsubsection}{Exports}{37}{subsubsection*.58}%
+\contentsline {subsubsection}{Taxes}{37}{subsubsection*.59}%
+\contentsline {subsubsection}{Recovered Treasure}{37}{subsubsection*.60}%
+\contentsline {subsubsection}{Worker Income}{37}{subsubsection*.61}%
+\contentsline {subsubsection}{Sale of Buildings}{37}{subsubsection*.62}%
+\contentsline {subsubsection}{Tribute from Other Kingdoms}{37}{subsubsection*.63}%
+\contentsline {subsection}{Expenses}{37}{subsection*.64}%
+\contentsline {subsubsection}{General Costs}{37}{subsubsection*.65}%
+\contentsline {subsubsection}{Spy Costs}{37}{subsubsection*.66}%
+\contentsline {subsubsection}{Other Mobile Human Unit Costs}{37}{subsubsection*.67}%
+\contentsline {subsubsection}{Caravan Costs}{38}{subsubsection*.68}%
+\contentsline {subsubsection}{Weapons Costs}{38}{subsubsection*.69}%
+\contentsline {subsubsection}{Ships Costs}{38}{subsubsection*.70}%
+\contentsline {subsubsection}{Buildings Costs}{38}{subsubsection*.71}%
+\contentsline {subsubsection}{Training Units}{38}{subsubsection*.72}%
+\contentsline {subsubsection}{Hiring Units}{38}{subsubsection*.73}%
+\contentsline {subsubsection}{Honoring Units}{38}{subsubsection*.74}%
+\contentsline {subsubsection}{Foreign Worker Salaries}{38}{subsubsection*.75}%
+\contentsline {subsubsection}{Grants to your Villages}{38}{subsubsection*.76}%
+\contentsline {subsubsection}{Grants to Other Villages}{38}{subsubsection*.77}%
+\contentsline {subsubsection}{Imports}{38}{subsubsection*.78}%
+\contentsline {subsubsection}{Aid/Tribute to other Kingdoms}{38}{subsubsection*.79}%
+\contentsline {section}{Trade}{39}{section*.80}%
+\contentsline {section}{Military}{39}{section*.81}%
+\contentsline {section}{Technology}{39}{section*.82}%
+\contentsline {section}{Espionage}{39}{section*.83}%
+\contentsline {section}{Ranking}{40}{section*.84}%
+\contentsline {section}{State of the Kingdom}{40}{section*.85}%
+\contentsline {subsection}{Food}{40}{subsection*.86}%
+\contentsline {subsection}{Treasure}{41}{subsection*.87}%
+\contentsline {subsection}{Calendar}{41}{subsection*.88}%
+\contentsline {subsection}{Reputation}{41}{subsection*.89}%
+\contentsline {section}{Map Modes}{43}{section*.90}%
+\contentsline {subsection}{Terrain View Button}{43}{subsection*.91}%
+\contentsline {subsection}{Borders View Button}{43}{subsection*.92}%
+\contentsline {subsection}{{Village View Button}}{43}{subsection*.93}%
+\contentsline {section}{{Unit Information}}{44}{section*.94}%
+\contentsline {section}{{News}}{44}{section*.95}%
+\contentsline {chapter}{\numberline {5}Buildings, Workers, \& Links}{45}{chapter.5}%
+\contentsline {section}{Constructing Your Buildings}{45}{section*.96}%
+\contentsline {section}{Selling Your Buildings}{46}{section*.97}%
+\contentsline {section}{Demolishing Your Buildings}{46}{section*.98}%
+\contentsline {section}{Repairing Your Buildings}{47}{section*.99}%
+\contentsline {section}{Units in Buildings}{47}{section*.100}%
+\contentsline {subsection}{Mobilizing/Laying off Working Units}{47}{subsection*.101}%
+\contentsline {subsection}{Changing a Worker’s Residence}{48}{subsection*.102}%
+\contentsline {section}{Linking Your Buildings}{48}{section*.103}%
+\contentsline {subsection}{Open Links}{49}{subsection*.104}%
+\contentsline {subsection}{Closed Links}{49}{subsection*.105}%
+\contentsline {section}{Inactive Links}{49}{section*.106}%
+\contentsline {subsection}{Fort-Village Links}{49}{subsection*.107}%
+\contentsline {subsection}{Village-Firm Links}{50}{subsection*.108}%
+\contentsline {subsection}{Village-Market Links}{51}{subsection*.109}%
+\contentsline {subsection}{Market-Factory Links}{51}{subsection*.110}%
+\contentsline {subsection}{Market-Mine Links}{52}{subsection*.111}%
+\contentsline {subsection}{Factory-Mine Links}{52}{subsection*.112}%
+\contentsline {subsection}{Market, Factory, and Mine-Harbor Links}{53}{subsection*.113}%
+\contentsline {chapter}{\numberline {6}Force \& Its Use}{54}{chapter.6}%
+\contentsline {section}{The Fort}{54}{section*.114}%
+\contentsline {subsection}{Conscription and Training}{54}{subsection*.115}%
+\contentsline {subsubsection}{How do you conscript Peasants?}{54}{subsubsection*.116}%
+\contentsline {subsubsection}{Combat and Leadership Levels}{55}{subsubsection*.117}%
+\contentsline {subsubsection}{Hit-Point Bars}{56}{subsubsection*.118}%
+\contentsline {subsection}{{Unit Alertness Modes in Forts}}{56}{subsection*.119}%
+\contentsline {subsection}{Unit Alertness Modes outside of Forts}{57}{subsection*.120}%
+\contentsline {subsection}{Sortie}{57}{subsection*.121}%
+\contentsline {subsection}{Numbering Groups}{58}{subsection*.122}%
+\contentsline {subsection}{Selecting Units in a Crowd}{58}{subsection*.123}%
+\contentsline {subsection}{Withdrawal}{58}{subsection*.124}%
+\contentsline {subsection}{Transfer}{59}{subsection*.125}%
+\contentsline {subsection}{Waypoints}{59}{subsection*.126}%
+\contentsline {subsection}{The Death of a King}{59}{subsection*.127}%
+\contentsline {subsection}{Restoring Unit Health}{60}{subsection*.128}%
+\contentsline {subsection}{Weapons in Forts}{60}{subsection*.129}%
+\contentsline {subsection}{Promotion, or How to Make a General}{60}{subsection*.130}%
+\contentsline {subsubsection}{How Do You Promote a Soldier?}{60}{subsubsection*.131}%
+\contentsline {subsection}{Demotion}{61}{subsection*.132}%
+\contentsline {subsection}{Honors}{61}{subsection*.133}%
+\contentsline {subsection}{Betrayal}{62}{subsection*.134}%
+\contentsline {chapter}{\numberline {7}Developing Your Economy}{63}{chapter.7}%
+\contentsline {section}{Mines and Their Placement}{63}{section*.135}%
+\contentsline {subsection}{Natural Resources}{63}{subsection*.136}%
+\contentsline {subsection}{Building Your Mines}{64}{subsection*.137}%
+\contentsline {subsection}{Linking Your Mines}{64}{subsection*.138}%
+\contentsline {subsection}{Operational Information}{65}{subsection*.139}%
+\contentsline {section}{Factories and Finished Goods}{65}{section*.140}%
+\contentsline {subsection}{Finished Goods}{66}{subsection*.141}%
+\contentsline {subsection}{Toggling Production}{66}{subsection*.142}%
+\contentsline {subsection}{Operational Information}{66}{subsection*.143}%
+\contentsline {section}{Markets and Caravans}{67}{section*.144}%
+\contentsline {subsection}{Building and Linking Markets}{67}{subsection*.145}%
+\contentsline {subsection}{Operational Information}{68}{subsection*.146}%
+\contentsline {subsection}{Hiring and Routing Caravans}{69}{subsection*.147}%
+\contentsline {subsubsection}{How do I set the Caravan’s route?}{69}{subsubsection*.148}%
+\contentsline {subsection}{Setting Caravan’s Loads}{70}{subsection*.149}%
+\contentsline {subsubsection}{{Automatic (A)}}{70}{subsubsection*.150}%
+\contentsline {subsubsection}{Nothing (N)}{70}{subsubsection*.151}%
+\contentsline {subsubsection}{Why Would You Want to Set Nothing?}{70}{subsubsection*.152}%
+\contentsline {subsubsection}{Raw Materials or Finished Goods}{71}{subsubsection*.153}%
+\contentsline {subsubsection}{Maximum Loads}{71}{subsubsection*.154}%
+\contentsline {subsection}{Idle Caravans}{71}{subsection*.155}%
+\contentsline {subsection}{Can You Drop off Your Goods at Foreign Markets?}{71}{subsection*.156}%
+\contentsline {subsection}{Closed Markets}{72}{subsection*.157}%
+\contentsline {subsection}{Healing Injured Caravans}{72}{subsection*.158}%
+\contentsline {subsection}{Limits on Caravan Numbers}{72}{subsection*.159}%
+\contentsline {subsection}{Attacking Caravans}{72}{subsection*.160}%
+\contentsline {subsection}{Disbanding Caravans}{73}{subsection*.161}%
+\contentsline {section}{Trading Situations}{73}{section*.162}%
+\contentsline {subsection}{Situation A: You have a producing Mine. What do you do with the Raw Material?}{73}{subsection*.163}%
+\contentsline {subsection}{Situation B: You have no mines, yet you wish to produce Finished Goods.}{74}{subsection*.164}%
+\contentsline {subsection}{Situation C: In one Village, you have a lot of potential consumers, yet you have no Finished Goods to sell them and no chance to produce them yourself.}{74}{subsection*.165}%
+\contentsline {subsection}{Situation D: You have many skilled Factory workers, turning out a surplus of goods.}{75}{subsection*.166}%
+\contentsline {subsection}{How can you sell even more goods in the above situation?}{76}{subsection*.167}%
+\contentsline {subsection}{Can other Kingdoms hire my workers?}{76}{subsection*.168}%
+\contentsline {chapter}{\numberline {8}Developing Weapons}{77}{chapter.8}%
+\contentsline {section}{Towers of Science}{77}{section*.169}%
+\contentsline {subsection}{Choosing Technology to Research}{77}{subsection*.170}%
+\contentsline {subsection}{Weapon Levels}{78}{subsection*.171}%
+\contentsline {section}{War Factories}{79}{section*.172}%
+\contentsline {subsection}{Make Weapon}{79}{subsection*.173}%
+\contentsline {subsubsection}{Producing a Single Weapon}{80}{subsubsection*.174}%
+\contentsline {subsubsection}{Production Queue}{80}{subsubsection*.175}%
+\contentsline {subsubsection}{Weapons Hit-Points}{80}{subsubsection*.176}%
+\contentsline {section}{Weapons}{81}{section*.177}%
+\contentsline {subsection}{Catapults}{82}{subsection*.178}%
+\contentsline {subsection}{Ballistae}{83}{subsection*.179}%
+\contentsline {subsection}{Cannon}{84}{subsection*.180}%
+\contentsline {subsection}{Spitfires}{85}{subsection*.181}%
+\contentsline {subsection}{Porcupines}{86}{subsection*.182}%
+\contentsline {subsection}{Unicorns}{87}{subsection*.183}%
+\contentsline {chapter}{\numberline {9}Harbors \& Ships}{88}{chapter.9}%
+\contentsline {section}{{Traders}}{88}{section*.184}%
+\contentsline {section}{{Transports}}{89}{section*.185}%
+\contentsline {section}{{Caravels}}{89}{section*.186}%
+\contentsline {subsection}{{On-Board Leadership}}{89}{subsection*.187}%
+\contentsline {section}{{Galleons}}{89}{section*.188}%
+\contentsline {section}{{Damaged Ships and Injured Sailors}}{90}{section*.189}%
+\contentsline {section}{{Conducting Seaborne Trade}}{90}{section*.190}%
+\contentsline {subsection}{{Linking Harbors to Sources of Goods}}{90}{subsection*.191}%
+\contentsline {subsection}{{Building Ships for Trade}}{91}{subsection*.192}%
+\contentsline {subsection}{{Setting Sail}}{91}{subsection*.193}%
+\contentsline {subsection}{{Setting Trade Routes and Cargo}}{92}{subsection*.194}%
+\contentsline {subsection}{{Controlling Your Ships}}{93}{subsection*.195}%
+\contentsline {section}{{War on the High Seas}}{93}{section*.196}%
+\contentsline {subsection}{{Attacking with Ships}}{93}{subsection*.197}%
+\contentsline {subsection}{{Loading Soldiers and Weapons onto Warships}}{94}{subsection*.198}%
+\contentsline {subsection}{{Unloading Warships}}{94}{subsection*.199}%
+\contentsline {chapter}{\numberline {10}Mercenaries}{95}{chapter.10}%
+\contentsline {section}{Hiring Mercenaries and Skilled Foreign Workers}{95}{section*.200}%
+\contentsline {subsection}{How to Hire a Mercenary}{95}{subsection*.201}%
+\contentsline {subsection}{When to Hire Mercenaries}{96}{subsection*.202}%
+\contentsline {chapter}{\numberline {11}Diplomacy}{98}{chapter.11}%
+\contentsline {section}{Contacting Other Kingdoms}{98}{section*.203}%
+\contentsline {section}{Replying to Other Kingdoms}{99}{section*.204}%
+\contentsline {section}{Possible Diplomatic Overtures}{99}{section*.205}%
+\contentsline {subsection}{Propose a Trade Treaty}{99}{subsection*.206}%
+\contentsline {subsection}{Propose a Friendly Treaty}{100}{subsection*.207}%
+\contentsline {subsection}{Propose an Alliance Treaty}{100}{subsection*.208}%
+\contentsline {subsection}{Request Immediate Military Aid}{100}{subsection*.209}%
+\contentsline {subsection}{Request a Trade Embargo}{101}{subsection*.210}%
+\contentsline {subsection}{Terminate Our Trade Treaty}{101}{subsection*.211}%
+\contentsline {subsection}{Terminate Our Friendly Treaty}{101}{subsection*.212}%
+\contentsline {subsection}{Terminate Our Alliance Treaty}{101}{subsection*.213}%
+\contentsline {subsection}{Request a Cease-Fire}{101}{subsection*.214}%
+\contentsline {subsection}{Request a Declaration of War against a Foe}{101}{subsection*.215}%
+\contentsline {subsection}{Request to Purchase Food}{102}{subsection*.216}%
+\contentsline {subsection}{Declare War}{102}{subsection*.217}%
+\contentsline {subsection}{Offer to Pay Tribute}{102}{subsection*.218}%
+\contentsline {subsection}{Demand Tribute}{102}{subsection*.219}%
+\contentsline {subsection}{Offer to Transfer Technology}{103}{subsection*.220}%
+\contentsline {subsection}{Request Technology}{103}{subsection*.221}%
+\contentsline {subsection}{Offer Aid}{103}{subsection*.222}%
+\contentsline {subsection}{Request Aid}{103}{subsection*.223}%
+\contentsline {subsection}{Offer to Purchase Throne and Unite Kingdoms}{104}{subsection*.224}%
+\contentsline {subsection}{Surrender}{104}{subsection*.225}%
+\contentsline {section}{Changes in Diplomatic Status}{105}{section*.226}%
+\contentsline {subsection}{From Friendly}{105}{subsection*.227}%
+\contentsline {subsection}{From Alliance}{105}{subsection*.228}%
+\contentsline {subsection}{From Neutral}{105}{subsection*.229}%
+\contentsline {subsection}{From Tense}{105}{subsection*.230}%
+\contentsline {subsection}{From War}{106}{subsection*.231}%
+\contentsline {section}{{Information}}{106}{section*.232}%
+\contentsline {section}{Multiplayer Chat}{106}{section*.233}%
+\contentsline {section}{Diplomatic Message Logs}{107}{section*.234}%
+\contentsline {chapter}{\numberline {12}Creating an Empire}{108}{chapter.12}%
+\contentsline {section}{Settling New Villages}{108}{section*.235}%
+\contentsline {subsection}{Controlling New Villages}{108}{subsection*.236}%
+\contentsline {section}{Taking over Enemy Villages}{109}{section*.237}%
+\contentsline {subsection}{What Is the Best Way to Take an Enemy Village?}{109}{subsection*.238}%
+\contentsline {section}{Absorbing Independent Villages}{109}{section*.239}%
+\contentsline {subsection}{By Force}{110}{subsection*.240}%
+\contentsline {subsection}{By Persuasion}{111}{subsection*.241}%
+\contentsline {subsubsection}{Building a Fort}{111}{subsubsection*.242}%
+\contentsline {subsubsection}{Providing Jobs}{111}{subsubsection*.243}%
+\contentsline {subsubsection}{Results of Persuasion}{112}{subsubsection*.244}%
+\contentsline {subsection}{By Guile}{112}{subsection*.245}%
+\contentsline {chapter}{\numberline {13}Spies \& Espionage}{113}{chapter.13}%
+\contentsline {section}{Infiltrating Spies}{113}{section*.246}%
+\contentsline {subsection}{A Spy’s Missions}{114}{subsection*.247}%
+\contentsline {subsubsection}{Sleep}{114}{subsubsection*.248}%
+\contentsline {subsubsection}{Sow Dissent}{115}{subsubsection*.249}%
+\contentsline {subsubsection}{Sabotage}{115}{subsubsection*.250}%
+\contentsline {subsubsection}{Bribe}{115}{subsubsection*.251}%
+\contentsline {subsubsection}{Why would you want to bribe someone?}{116}{subsubsection*.252}%
+\contentsline {subsubsection}{How Do I Offer a Bribe?}{116}{subsubsection*.253}%
+\contentsline {subsubsection}{Stealing Information}{117}{subsubsection*.254}%
+\contentsline {subsubsection}{Assassination}{117}{subsubsection*.255}%
+\contentsline {section}{Other Espionage Details}{118}{section*.256}%
+\contentsline {subsection}{Mobilizing Spies}{118}{subsection*.257}%
+\contentsline {subsection}{Capturing Enemy Buildings}{118}{subsection*.258}%
+\contentsline {subsubsection}{How Do You Know that a Building Is Empty?}{118}{subsubsection*.259}%
+\contentsline {subsubsection}{What Happens when the Building Your Spy Is in Is Destroyed?}{119}{subsubsection*.260}%
+\contentsline {subsection}{When Your Spy Becomes a General}{119}{subsection*.261}%
+\contentsline {subsection}{When Your Spy Becomes a King}{119}{subsection*.262}%
+\contentsline {subsection}{Disloyal Spies}{120}{subsection*.263}%
+\contentsline {subsection}{Executing Spies}{120}{subsection*.264}%
+\contentsline {subsection}{Dropping Spy Identities}{120}{subsection*.265}%
+\contentsline {subsection}{The Cost of Spies}{120}{subsection*.266}%
+\contentsline {subsection}{Spies and Your Reputation}{121}{subsection*.267}%
+\contentsline {subsection}{Limitations}{121}{subsection*.268}%
+\contentsline {section}{Counterspies}{121}{section*.269}%
+\contentsline {chapter}{\numberline {14}Nationalities}{122}{chapter.14}%
+\contentsline {section}{Chinese}{123}{section*.270}%
+\contentsline {section}{Greeks}{124}{section*.271}%
+\contentsline {section}{Japanese}{125}{section*.272}%
+\contentsline {section}{Maya}{126}{section*.273}%
+\contentsline {section}{Normans}{127}{section*.274}%
+\contentsline {section}{Persians}{128}{section*.275}%
+\contentsline {section}{Vikings}{129}{section*.276}%
+\contentsline {section}{Egyptians}{130}{section*.277}%
+\contentsline {section}{Mughuls}{131}{section*.278}%
+\contentsline {section}{Zulus}{132}{section*.279}%
+\contentsline {chapter}{\numberline {15}Fryhtans \& Their Ways}{133}{chapter.15}%
+\contentsline {section}{Fryhtan Lairs}{133}{section*.280}%
+\contentsline {section}{Why Therefore Would You Disturb Them?}{133}{section*.281}%
+\contentsline {section}{How Do You Relieve Them of Their Wealth?}{134}{section*.282}%
+\contentsline {section}{How Do I Acquire Scrolls of Power?}{134}{section*.283}%
+\contentsline {section}{Of What Use Are the Scrolls of Power?}{134}{section*.284}%
+\contentsline {chapter}{\numberline {16}Seats of Power \& Greater Beings}{135}{chapter.16}%
+\contentsline {section}{What Purpose Do They Serve?}{135}{section*.285}%
+\contentsline {section}{Greater Beings}{136}{section*.286}%
+\contentsline {subsection}{Chinese Jing Nung}{136}{subsection*.287}%
+\contentsline {subsection}{Greek Phoenix}{137}{subsection*.288}%
+\contentsline {subsection}{Persian Lord of Healing}{138}{subsection*.289}%
+\contentsline {subsection}{Norman Dragon}{139}{subsection*.290}%
+\contentsline {subsection}{Japanese Mind Turner}{140}{subsection*.291}%
+\contentsline {subsection}{Maya Kukulcan}{141}{subsection*.292}%
+\contentsline {subsection}{Viking Thor}{142}{subsection*.293}%
+\contentsline {subsection}{Egyptian Isis}{143}{subsection*.294}%
+\contentsline {subsection}{Mughul Djinni}{144}{subsection*.295}%
+\contentsline {subsection}{Zulu uNkulunkulu}{145}{subsection*.296}%
+\contentsline {section}{How to Invoke a Greater Being}{145}{section*.297}%
+\contentsline {chapter}{\numberline {17}Rebellion \& Rebels}{147}{chapter.17}%
+\contentsline {section}{Rebellious Units}{147}{section*.298}%
+\contentsline {section}{Rebellious Peasants}{147}{section*.299}%
+\contentsline {section}{Mobile Rebels}{147}{section*.300}%
+\contentsline {section}{Rebel Controlled Villages}{148}{section*.301}%
+\contentsline {section}{Attacking Rebel Controlled Villages}{148}{section*.302}%
+\contentsline {section}{Destroying a Rebel Village}{148}{section*.303}%
+\contentsline {chapter}{\numberline {18}Fire \& the Forces of Nature}{149}{chapter.18}%
+\contentsline {section}{Fire}{149}{section*.304}%
+\contentsline {section}{Lightning}{149}{section*.305}%
+\contentsline {section}{Earthquakes}{150}{section*.306}%
+\contentsline {section}{Rain}{150}{section*.307}%
+\contentsline {section}{Snow}{150}{section*.308}%
+\contentsline {section}{Tornadoes}{150}{section*.309}%
+\contentsline {chapter}{\numberline {19}Assorted Costs \& Amounts}{151}{chapter.19}%
+\contentsline {section}{Buildings}{151}{section*.310}%
+\contentsline {section}{Units}{152}{section*.311}%
+\contentsline {section}{Technology}{152}{section*.312}%
+\contentsline {section}{General Information}{153}{section*.313}%
+\contentsline {chapter}{\numberline {20}Strategy Tips}{154}{chapter.20}%
+\contentsline {section}{Economic}{154}{section*.314}%
+\contentsline {section}{Military}{154}{section*.315}%
+\contentsline {section}{Espionage}{155}{section*.316}%
+\contentsline {section}{Small Kingdom Survival}{157}{section*.317}%
+\contentsline {chapter}{\numberline {21}FAQ}{158}{chapter.21}%
+\contentsline {chapter}{\numberline {22}Credits}{164}{chapter.22}%
+\contentsline {section}{Enlight Software}{164}{section*.318}%
+\contentsline {section}{Interactive Magic}{166}{section*.319}%
+\contentsline {section}{Seven Kingdoms: Ancient Adversaries OSS Project}{167}{section*.320}%
+\contentsline {chapter}{Index}{169}{section*.320}%

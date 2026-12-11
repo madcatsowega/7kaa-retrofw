@@ -1,0 +1,339 @@
+\indexentry{registering|hyperpage}{iii}
+\indexentry{getting started|hyperpage}{2}
+\indexentry{starting a game|hyperpage}{2}
+\indexentry{game!system requirement|hyperpage}{2}
+\indexentry{system requirements|hyperpage}{2}
+\indexentry{main menu|hyperpage}{3}
+\indexentry{game!single player|hyperpage}{3}
+\indexentry{single player game|hyperpage}{3}
+\indexentry{game!training|hyperpage}{3}
+\indexentry{training|hyperpage}{3}
+\indexentry{game!starting|hyperpage}{5}
+\indexentry{new game|hyperpage}{5}
+\indexentry{game!winning and losing|hyperpage}{10}
+\indexentry{losing game|hyperpage}{10}
+\indexentry{winning game|hyperpage}{10}
+\indexentry{game!loading previous saved|hyperpage}{10}
+\indexentry{loading game|hyperpage}{10}
+\indexentry{game!scenarios|hyperpage}{11}
+\indexentry{scenarios|hyperpage}{11}
+\indexentry{game!multiplayer|hyperpage}{12}
+\indexentry{multiplayer!game|hyperpage}{12}
+\indexentry{encyclopedia|hyperpage}{15}
+\indexentry{hall of fame|hyperpage}{15}
+\indexentry{in-game menu|hyperpage}{16}
+\indexentry{help|hyperpage}{18}
+\indexentry{game!saving|hyperpage}{18}
+\indexentry{saving game|hyperpage}{18}
+\indexentry{retiring|hyperpage}{19}
+\indexentry{map ID|hyperpage}{19}
+\indexentry{mouse commands|hyperpage}{19}
+\indexentry{hotkeys|hyperpage}{20}
+\indexentry{keyboard shortcuts|hyperpage}{20}
+\indexentry{cheats|hyperpage}{23}
+\indexentry{demographics of village|hyperpage}{24}
+\indexentry{villages!demographics|hyperpage}{24}
+\indexentry{peasants|hyperpage}{25}
+\indexentry{loyalty|hyperpage}{25}
+\indexentry{quality of life|hyperpage}{27}
+\indexentry{commanding peasants|hyperpage}{27}
+\indexentry{recruiting peasants|hyperpage}{27}
+\indexentry{moving between villages|hyperpage}{27}
+\indexentry{villages!moving between|hyperpage}{27}
+\indexentry{training peasants|hyperpage}{28}
+\indexentry{skills!construction|hyperpage}{29}
+\indexentry{construction skill|hyperpage}{29}
+\indexentry{skills!leadership|hyperpage}{29}
+\indexentry{leadership skill|hyperpage}{29}
+\indexentry{skills!mining|hyperpage}{30}
+\indexentry{mining skill|hyperpage}{30}
+\indexentry{skills!manufacturing|hyperpage}{30}
+\indexentry{manufacturing skill|hyperpage}{30}
+\indexentry{skills!research|hyperpage}{30}
+\indexentry{research skill|hyperpage}{30}
+\indexentry{skills!spying|hyperpage}{30}
+\indexentry{spying skill|hyperpage}{30}
+\indexentry{collecting taxes|hyperpage}{32}
+\indexentry{taxes|hyperpage}{32}
+\indexentry{grants|hyperpage}{32}
+\indexentry{game!interface|hyperpage}{34}
+\indexentry{interface of game|hyperpage}{34}
+\indexentry{kingdoms scroll|hyperpage}{34}
+\indexentry{information on the relationship with other kingdom|hyperpage}{35}
+\indexentry{allowing attack|hyperpage}{35}
+\indexentry{attacking!Allow Attack option|hyperpage}{36}
+\indexentry{villages scroll|hyperpage}{36}
+\indexentry{economy scroll|hyperpage}{36}
+\indexentry{income|hyperpage}{37}
+\indexentry{expenses|hyperpage}{37}
+\indexentry{trade!scroll|hyperpage}{39}
+\indexentry{military scroll|hyperpage}{39}
+\indexentry{technology scroll|hyperpage}{39}
+\indexentry{espionage scroll|hyperpage}{39}
+\indexentry{ranking scroll|hyperpage}{40}
+\indexentry{kingdom!state of|hyperpage}{40}
+\indexentry{state of kingdom|hyperpage}{40}
+\indexentry{food|hyperpage}{40}
+\indexentry{treasure|hyperpage}{41}
+\indexentry{calendar|hyperpage}{41}
+\indexentry{reputation|hyperpage}{41}
+\indexentry{map modes|hyperpage}{43}
+\indexentry{World Map modes!terrain view|hyperpage}{43}
+\indexentry{World Map modes!border view|hyperpage}{43}
+\indexentry{World Map modes!village view|hyperpage}{43}
+\indexentry{news|hyperpage}{44}
+\indexentry{buildings!constructing|hyperpage}{45}
+\indexentry{constructing buildings|hyperpage}{45}
+\indexentry{buildings!selling|hyperpage}{46}
+\indexentry{selling buildings|hyperpage}{46}
+\indexentry{buildings!demolishing|hyperpage}{46}
+\indexentry{demolishing buildings|hyperpage}{46}
+\indexentry{buildings!repairing|hyperpage}{47}
+\indexentry{repairing buildings|hyperpage}{47}
+\indexentry{buildings!units inside|hyperpage}{47}
+\indexentry{units!inside buildings|hyperpage}{47}
+\indexentry{units!laying off|hyperpage}{47}
+\indexentry{units!mobilizing|hyperpage}{47}
+\indexentry{changing a unit's residence|hyperpage}{48}
+\indexentry{units!changing residence|hyperpage}{48}
+\indexentry{buildings!linking|hyperpage}{48}
+\indexentry{linking buildings|hyperpage}{48}
+\indexentry{open links|hyperpage}{49}
+\indexentry{links!open|hyperpage}{49}
+\indexentry{closed links|hyperpage}{49}
+\indexentry{links!closed|hyperpage}{49}
+\indexentry{inactive links|hyperpage}{49}
+\indexentry{links!inactive|hyperpage}{49}
+\indexentry{fort-village links|hyperpage}{49}
+\indexentry{links!fort-village|hyperpage}{49}
+\indexentry{links!village-firm|hyperpage}{50}
+\indexentry{village-firm links|hyperpage}{50}
+\indexentry{links!village-market|hyperpage}{51}
+\indexentry{village-market links|hyperpage}{51}
+\indexentry{links!market-factory|hyperpage}{51}
+\indexentry{market-factory links|hyperpage}{51}
+\indexentry{links!market-mine|hyperpage}{52}
+\indexentry{market-mine links|hyperpage}{52}
+\indexentry{factory-mine links|hyperpage}{52}
+\indexentry{links!factory-mine|hyperpage}{52}
+\indexentry{links!market, factory, mine-harbor|hyperpage}{53}
+\indexentry{market, factory, mine-harbor links|hyperpage}{53}
+\indexentry{using force|hyperpage}{54}
+\indexentry{conscription|hyperpage}{54}
+\indexentry{combat and leadership levels|hyperpage}{55}
+\indexentry{hit-points bars|hyperpage}{56}
+\indexentry{altertness mode!in fort|hyperpage}{56}
+\indexentry{units!alterness modes in forts|hyperpage}{56}
+\indexentry{altertness mode!outside fort|hyperpage}{57}
+\indexentry{units!alterness modes outside forts|hyperpage}{57}
+\indexentry{sortie|hyperpage}{57}
+\indexentry{numbering groups|hyperpage}{58}
+\indexentry{selecting unit from a crowd|hyperpage}{58}
+\indexentry{units!selecting from a crowd|hyperpage}{58}
+\indexentry{units!withdrawal|hyperpage}{58}
+\indexentry{transferring unit|hyperpage}{59}
+\indexentry{units!transfer|hyperpage}{59}
+\indexentry{setting!waypoints|hyperpage}{59}
+\indexentry{units!setting wayspoints|hyperpage}{59}
+\indexentry{death of king|hyperpage}{59}
+\indexentry{king!death of|hyperpage}{59}
+\indexentry{restoring unit health|hyperpage}{60}
+\indexentry{units!restoring health|hyperpage}{60}
+\indexentry{weapons!in forts|hyperpage}{60}
+\indexentry{promoting units|hyperpage}{60}
+\indexentry{units!promoting|hyperpage}{60}
+\indexentry{demoting unit|hyperpage}{61}
+\indexentry{units!demoting|hyperpage}{61}
+\indexentry{honors for units|hyperpage}{61}
+\indexentry{units!honors|hyperpage}{61}
+\indexentry{betrayal|hyperpage}{62}
+\indexentry{units!betrayal|hyperpage}{62}
+\indexentry{economic development|hyperpage}{63}
+\indexentry{mines!placing|hyperpage}{63}
+\indexentry{placing mines|hyperpage}{63}
+\indexentry{natural resources|hyperpage}{63}
+\indexentry{building!mines|hyperpage}{64}
+\indexentry{mines!building|hyperpage}{64}
+\indexentry{linking mines|hyperpage}{64}
+\indexentry{mines!linking|hyperpage}{64}
+\indexentry{mines!operational information|hyperpage}{65}
+\indexentry{factories!finished goods|hyperpage}{66}
+\indexentry{factories!toggling production|hyperpage}{66}
+\indexentry{toggling factory production|hyperpage}{66}
+\indexentry{factories!operational information|hyperpage}{66}
+\indexentry{building!markets and caravans|hyperpage}{67}
+\indexentry{markets!building|hyperpage}{67}
+\indexentry{caravans!building|hyperpage}{67}
+\indexentry{markets!operational information|hyperpage}{68}
+\indexentry{caravans!hiring and routing|hyperpage}{69}
+\indexentry{hiring and routing caravans|hyperpage}{69}
+\indexentry{caravans!setting loads|hyperpage}{70}
+\indexentry{caravans!idle|hyperpage}{71}
+\indexentry{closed markets|hyperpage}{71}
+\indexentry{markets!closed|hyperpage}{72}
+\indexentry{caravans!healing injured|hyperpage}{72}
+\indexentry{caravans!limits|hyperpage}{72}
+\indexentry{caravans!attacking|hyperpage}{72}
+\indexentry{attacking!caravans|hyperpage}{72}
+\indexentry{caravans!disbanding|hyperpage}{73}
+\indexentry{disbanding caravans|hyperpage}{73}
+\indexentry{trading|hyperpage}{73}
+\indexentry{weapons!developing|hyperpage}{77}
+\indexentry{towers of science|hyperpage}{77}
+\indexentry{researching weapons|hyperpage}{77}
+\indexentry{weapons!research|hyperpage}{77}
+\indexentry{weapons!levels|hyperpage}{78}
+\indexentry{war factories|hyperpage}{79}
+\indexentry{creating!weapons in war factory|hyperpage}{79}
+\indexentry{weapons!creating in war factory|hyperpage}{79}
+\indexentry{weapons!hit points|hyperpage}{80}
+\indexentry{weapons!characteristics|hyperpage}{81}
+\indexentry{catapults|hyperpage}{82}
+\indexentry{ballistae|hyperpage}{83}
+\indexentry{cannon|hyperpage}{84}
+\indexentry{spitfires|hyperpage}{85}
+\indexentry{porcupines|hyperpage}{86}
+\indexentry{unicorns|hyperpage}{87}
+\indexentry{habors|hyperpage}{88}
+\indexentry{ships|hyperpage}{88}
+\indexentry{trader ships|hyperpage}{88}
+\indexentry{transport ships|hyperpage}{89}
+\indexentry{caravels|hyperpage}{89}
+\indexentry{damaged ships|hyperpage}{90}
+\indexentry{injured sailors|hyperpage}{90}
+\indexentry{seaborne trade|hyperpage}{90}
+\indexentry{linking harbors|hyperpage}{90}
+\indexentry{building!ships|hyperpage}{91}
+\indexentry{setting!sail|hyperpage}{91}
+\indexentry{setting!trade routes (sea)|hyperpage}{92}
+\indexentry{trade!setting routes (sea)|hyperpage}{92}
+\indexentry{controlling ships|hyperpage}{93}
+\indexentry{war on sea|hyperpage}{93}
+\indexentry{mercenariees|hyperpage}{95}
+\indexentry{hiring mercenaries|hyperpage}{95}
+\indexentry{diplomacy!contacting other kingdoms|hyperpage}{98}
+\indexentry{diplomacy!replying to other kingdoms|hyperpage}{99}
+\indexentry{diplomacy!possible overtures|hyperpage}{99}
+\indexentry{diplomacy!trade treaty|hyperpage}{99}
+\indexentry{trade!treaty!proposing|hyperpage}{99}
+\indexentry{diplomacy!friendly treaty|hyperpage}{100}
+\indexentry{friendly treaty!proposing|hyperpage}{100}
+\indexentry{alliance treaty!proposing|hyperpage}{100}
+\indexentry{diplomacy!alliance treaty|hyperpage}{100}
+\indexentry{military aid|hyperpage}{100}
+\indexentry{trade!embargo|hyperpage}{101}
+\indexentry{trade!treaty!terminating|hyperpage}{101}
+\indexentry{friendly treaty!terminating|hyperpage}{101}
+\indexentry{alliance treaty!terminating|hyperpage}{101}
+\indexentry{cease-fire|hyperpage}{101}
+\indexentry{declaration of war|hyperpage}{101}
+\indexentry{request to purchase food|hyperpage}{102}
+\indexentry{declaration of war|hyperpage}{102}
+\indexentry{diplomacy!declaration of war|hyperpage}{102}
+\indexentry{tribute!offer to pay|hyperpage}{102}
+\indexentry{tribute!demand for|hyperpage}{102}
+\indexentry{transferring technology|hyperpage}{103}
+\indexentry{requesting technology|hyperpage}{103}
+\indexentry{aid!offering|hyperpage}{103}
+\indexentry{aid!requesting|hyperpage}{103}
+\indexentry{purchasing throne|hyperpage}{104}
+\indexentry{uniting kingdoms|hyperpage}{104}
+\indexentry{surrender|hyperpage}{104}
+\indexentry{changes in diplomatic status|hyperpage}{105}
+\indexentry{chat, multiplayer|hyperpage}{106}
+\indexentry{Mutiplayer!chat|hyperpage}{106}
+\indexentry{diplomatic message logs|hyperpage}{107}
+\indexentry{creating!empire|hyperpage}{108}
+\indexentry{villages!settling new|hyperpage}{108}
+\indexentry{villages!controlling new|hyperpage}{108}
+\indexentry{villages!taking over enemy|hyperpage}{109}
+\indexentry{villages!absorbing independent!by force|hyperpage}{110}
+\indexentry{villages!absorbing independent!by persuation|hyperpage}{111}
+\indexentry{espionage|hyperpage}{113}
+\indexentry{spy!acquiring|hyperpage}{113}
+\indexentry{spy!missions|hyperpage}{114}
+\indexentry{spy!sleep mode|hyperpage}{114}
+\indexentry{spy!sow dissent mode|hyperpage}{115}
+\indexentry{spy!sabotage mode|hyperpage}{115}
+\indexentry{spy!bribe mode|hyperpage}{115}
+\indexentry{spy!stealing information|hyperpage}{117}
+\indexentry{assassination|hyperpage}{117}
+\indexentry{spy!assassination attempts|hyperpage}{117}
+\indexentry{spy!mobilization|hyperpage}{118}
+\indexentry{buildings!capturing enemy buildings|hyperpage}{118}
+\indexentry{spy!capturing enemy buildings|hyperpage}{118}
+\indexentry{spy!becoming a general|hyperpage}{119}
+\indexentry{spy!becoming King|hyperpage}{119}
+\indexentry{spy!disloyal|hyperpage}{120}
+\indexentry{spy!executing|hyperpage}{120}
+\indexentry{spy!dropping indentity|hyperpage}{120}
+\indexentry{spy!cost|hyperpage}{120}
+\indexentry{spy!effect on reputation|hyperpage}{121}
+\indexentry{spy!limitations|hyperpage}{121}
+\indexentry{counterspy|hyperpage}{121}
+\indexentry{Chinese nationality|hyperpage}{123}
+\indexentry{nationalities!Chinese|hyperpage}{123}
+\indexentry{Greek nationality|hyperpage}{124}
+\indexentry{nationalities!Greek|hyperpage}{124}
+\indexentry{Japanese nationality|hyperpage}{125}
+\indexentry{nationalities!Japanese|hyperpage}{125}
+\indexentry{Mayan nationality|hyperpage}{126}
+\indexentry{nationalities!Maya|hyperpage}{126}
+\indexentry{Norman nationality|hyperpage}{127}
+\indexentry{nationalities!Norman|hyperpage}{127}
+\indexentry{Persian nationality|hyperpage}{128}
+\indexentry{nationalities!Persian|hyperpage}{128}
+\indexentry{Viking nationality|hyperpage}{129}
+\indexentry{nationalities!Viking|hyperpage}{129}
+\indexentry{Egyptian nationality|hyperpage}{130}
+\indexentry{nationalities!Egyptian|hyperpage}{130}
+\indexentry{Mughul nationality|hyperpage}{131}
+\indexentry{nationalities!Mughul|hyperpage}{131}
+\indexentry{Zulu nationality|hyperpage}{132}
+\indexentry{nationalities!Zulu|hyperpage}{132}
+\indexentry{Fryhtans!lairs|hyperpage}{133}
+\indexentry{Fryhtans!disturbing|hyperpage}{133}
+\indexentry{scrolls of power|hyperpage}{134}
+\indexentry{seats of power|hyperpage}{135}
+\indexentry{greater beings!Chinese Jing Nung|hyperpage}{136}
+\indexentry{Jing Nung|hyperpage}{136}
+\indexentry{greater beings!Greek Phoenix|hyperpage}{137}
+\indexentry{Phoenix|hyperpage}{137}
+\indexentry{greater beings!Persian Lord of Healing|hyperpage}{138}
+\indexentry{Lord of Healing|hyperpage}{138}
+\indexentry{greater beings!Norman Dragon|hyperpage}{139}
+\indexentry{Dragon|hyperpage}{139}
+\indexentry{greater beings!Japanese Mind Turner|hyperpage}{140}
+\indexentry{Mind Turner|hyperpage}{140}
+\indexentry{greater beings!Maya Kukulcan|hyperpage}{141}
+\indexentry{Kukulcan|hyperpage}{141}
+\indexentry{greater beings!Viking Thor|hyperpage}{142}
+\indexentry{Thor|hyperpage}{142}
+\indexentry{greater beings!Egyptian Isis|hyperpage}{143}
+\indexentry{Isis|hyperpage}{143}
+\indexentry{greater beings!Mughul Djinni|hyperpage}{144}
+\indexentry{Djinni|hyperpage}{144}
+\indexentry{greater beings!Zulu uNkulunkulu|hyperpage}{145}
+\indexentry{uNkulunkulu|hyperpage}{145}
+\indexentry{invoking greater beings|hyperpage}{145}
+\indexentry{rebellious units|hyperpage}{147}
+\indexentry{units!rebellious|hyperpage}{147}
+\indexentry{rebels!peasant|hyperpage}{147}
+\indexentry{rebels!mobile|hyperpage}{147}
+\indexentry{villages!rebel controlled|hyperpage}{148}
+\indexentry{attacking!rebel villages|hyperpage}{148}
+\indexentry{villages!attacking rebel|hyperpage}{148}
+\indexentry{destroying rebel villages|hyperpage}{148}
+\indexentry{fire|hyperpage}{149}
+\indexentry{lightning|hyperpage}{149}
+\indexentry{earthquakes|hyperpage}{150}
+\indexentry{rain|hyperpage}{150}
+\indexentry{snow|hyperpage}{150}
+\indexentry{tornados|hyperpage}{150}
+\indexentry{costs|hyperpage}{151}
+\indexentry{tips|hyperpage}{154}
+\indexentry{strategy!economic|hyperpage}{154}
+\indexentry{strategy!military|hyperpage}{154}
+\indexentry{strategy!espionage|hyperpage}{155}
+\indexentry{strategy!small kingdom survival|hyperpage}{157}
+\indexentry{frequently asked questions|hyperpage}{158}
