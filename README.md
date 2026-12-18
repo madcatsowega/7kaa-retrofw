@@ -76,3 +76,9 @@ make opk
 
 - Upstream game & open-source assets: [**7kfans / Seven Kingdoms: Ancient Adversaries 2.15.7**](https://7kfans.com/), licensed under **GPL-2.0**.
 - *Seven Kingdoms* is a trademark of Enlight Software Ltd., used by the open-source 7kfans release under Enlight's permission.
+
+---
+
+## About This Project
+
+This is a personal hobby project built for my own RS-97 Plus using AI-assisted workflows, with all features and builds tested on real hardware. I'm sharing it as-is in case others find it useful, but I'm not accepting pull requests or providing ongoing support / issue triage. Feel free to fork the repository and adapt it however you like!
